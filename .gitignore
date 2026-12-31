@@ -33,3 +33,4 @@ go.work.sum
 
 /remo-monitor
 /remo-monitor-linux-arm64
+/cmd/remo-monitor/remo-monitor
