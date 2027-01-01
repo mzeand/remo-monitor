@@ -1,0 +1,8 @@
+[Unit]
+Description=Collect Nature Remo sensor readings
+
+[Service]
+Type=oneshot
+User=YOUR_USER_NAME
+WorkingDirectory=YOUR_WORKING_DIR
+ExecStart=YOUR_WORKING_DIR/scripts/collect.sh -device-name YOUR_DEVICE_BANE

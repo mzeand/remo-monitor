@@ -1,0 +1,10 @@
+[Unit]
+Description=Collect Nature Remo sensor readings periodically
+
+[Timer]
+OnBootSec=1min
+OnUnitInactiveSec=5min
+Unit=remo-monitor.service
+
+[Install]
+WantedBy=timers.target
